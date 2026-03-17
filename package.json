@@ -147,7 +147,7 @@
     "semver-dsl": "^1.0.1",
     "source-map": "0.7.6",
     "source-map-support": "0.5.21",
-    "systemjs": "0.18.10",
+    "systemjs": "6.15.1",
     "terser": "^5.8.0",
     "tinyglobby": "^0.2.12",
     "todomvc-app-css": "^2.3.0",
